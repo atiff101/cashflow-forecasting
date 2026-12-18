@@ -1,0 +1,6 @@
+lxml
+pandas
+pyodbc
+sqlalchemy
+pytest
+jupyterlab
