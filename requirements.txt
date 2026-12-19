@@ -4,3 +4,7 @@ pyodbc
 sqlalchemy
 pytest
 jupyterlab
+statsmodels
+scikit-learn
+matplotlib
+-e .
