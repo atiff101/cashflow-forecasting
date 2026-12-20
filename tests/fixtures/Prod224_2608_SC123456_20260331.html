@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Made-up micro-entity (FRS 105, FRC 2023 taxonomy), Scottish company number.
+     Creditors use BOTH dimensions at once; net current liabilities are negative;
+     accruals are shown outside creditors, as micro-entity balance sheets allow. -->
+<html
+  xmlns="http://www.w3.org/1999/xhtml"
+  xmlns:ix="http://www.xbrl.org/2013/inlineXBRL"
+  xmlns:xbrli="http://www.xbrl.org/2003/instance"
+  xmlns:xbrldi="http://xbrl.org/2006/xbrldi"
+  xmlns:iso4217="http://www.xbrl.org/2003/iso4217"
+  xmlns:core="http://xbrl.frc.org.uk/fr/2023-01-01/core"
+  xmlns:bus="http://xbrl.frc.org.uk/cd/2023-01-01/business"
+>
+  <head>
+    <title>Tiny Ventures Ltd</title>
+  </head>
+  <body>
+    <div style="display: none">
+      <ix:header>
+        <ix:hidden>
+          <ix:nonNumeric name="bus:EntityDormantTruefalse" contextRef="cy"
+            >false</ix:nonNumeric
+          >
+          <ix:nonNumeric
+            name="bus:AccountingStandardsApplied"
+            contextRef="std"
+          ></ix:nonNumeric>
+          <ix:nonNumeric
+            name="bus:EntityCurrentLegalOrRegisteredName"
+            contextRef="cy"
+            >TINY VENTURES LTD</ix:nonNumeric
+          >
+        </ix:hidden>
+        <ix:resources>
+          <xbrli:context id="cy"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >SC123456</xbrli:identifier
+              ></xbrli:entity
+            >
+            <xbrli:period
+              ><xbrli:startDate>2025-04-01</xbrli:startDate
+              ><xbrli:endDate>2026-03-31</xbrli:endDate></xbrli:period
+            ></xbrli:context
+          >
+          <xbrli:context id="cy_i"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >SC123456</xbrli:identifier
+              ></xbrli:entity
+            >
+            <xbrli:period
+              ><xbrli:instant>2026-03-31</xbrli:instant></xbrli:period
+            ></xbrli:context
+          >
+          <xbrli:context id="py_i"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >SC123456</xbrli:identifier
+              ></xbrli:entity
+            >
+            <xbrli:period
+              ><xbrli:instant>2025-03-31</xbrli:instant></xbrli:period
+            ></xbrli:context
+          >
+          <xbrli:context id="cy_cred"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >SC123456</xbrli:identifier
+              >
+              <xbrli:segment>
+                <xbrldi:explicitMember
+                  dimension="core:FinancialInstrumentCurrentNon-currentDimension"
+                  >core:CurrentFinancialInstruments</xbrldi:explicitMember
+                >
+                <xbrldi:explicitMember
+                  dimension="core:MaturitiesOrExpirationPeriodsDimension"
+                  >core:WithinOneYear</xbrldi:explicitMember
+                >
+              </xbrli:segment></xbrli:entity
+            >
+            <xbrli:period
+              ><xbrli:instant>2026-03-31</xbrli:instant></xbrli:period
+            ></xbrli:context
+          >
+          <xbrli:context id="py_cred"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >SC123456</xbrli:identifier
+              >
+              <xbrli:segment>
+                <xbrldi:explicitMember
+                  dimension="core:FinancialInstrumentCurrentNon-currentDimension"
+                  >core:CurrentFinancialInstruments</xbrldi:explicitMember
+                >
+                <xbrldi:explicitMember
+                  dimension="core:MaturitiesOrExpirationPeriodsDimension"
+                  >core:WithinOneYear</xbrldi:explicitMember
+                >
+              </xbrli:segment></xbrli:entity
+            >
+            <xbrli:period
+              ><xbrli:instant>2025-03-31</xbrli:instant></xbrli:period
+            ></xbrli:context
+          >
+          <xbrli:context id="std"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >SC123456</xbrli:identifier
+              >
+              <xbrli:segment
+                ><xbrldi:explicitMember
+                  dimension="bus:AccountingStandardsDimension"
+                  >bus:Micro-entities</xbrldi:explicitMember
+                ></xbrli:segment
+              ></xbrli:entity
+            >
+            <xbrli:period
+              ><xbrli:startDate>2025-04-01</xbrli:startDate
+              ><xbrli:endDate>2026-03-31</xbrli:endDate></xbrli:period
+            ></xbrli:context
+          >
+          <xbrli:unit id="GBP"
+            ><xbrli:measure>iso4217:GBP</xbrli:measure></xbrli:unit
+          >
+        </ix:resources>
+      </ix:header>
+    </div>
+    <table>
+      <tr>
+        <td>Current assets</td>
+        <td>
+          <ix:nonFraction
+            name="core:CurrentAssets"
+            contextRef="cy_i"
+            unitRef="GBP"
+            decimals="0"
+            >5,400</ix:nonFraction
+          >
+        </td>
+        <td>
+          <ix:nonFraction
+            name="core:CurrentAssets"
+            contextRef="py_i"
+            unitRef="GBP"
+            decimals="0"
+            >4,100</ix:nonFraction
+          >
+        </td>
+      </tr>
+      <tr>
+        <td>Creditors: amounts falling due within one year</td>
+        <td>
+          <ix:nonFraction
+            name="core:Creditors"
+            contextRef="cy_cred"
+            unitRef="GBP"
+            decimals="0"
+            >6,900</ix:nonFraction
+          >
+        </td>
+        <td>
+          <ix:nonFraction
+            name="core:Creditors"
+            contextRef="py_cred"
+            unitRef="GBP"
+            decimals="0"
+            >3,200</ix:nonFraction
+          >
+        </td>
+      </tr>
+      <tr>
+        <td>Net current (liabilities)/assets</td>
+        <td>
+          (<ix:nonFraction
+            name="core:NetCurrentAssetsLiabilities"
+            contextRef="cy_i"
+            unitRef="GBP"
+            decimals="0"
+            sign="-"
+            >1,500</ix:nonFraction
+          >)
+        </td>
+        <td>
+          <ix:nonFraction
+            name="core:NetCurrentAssetsLiabilities"
+            contextRef="py_i"
+            unitRef="GBP"
+            decimals="0"
+            >900</ix:nonFraction
+          >
+        </td>
+      </tr>
+      <tr>
+        <td>Total assets less current liabilities</td>
+        <td>
+          (<ix:nonFraction
+            name="core:TotalAssetsLessCurrentLiabilities"
+            contextRef="cy_i"
+            unitRef="GBP"
+            decimals="0"
+            sign="-"
+            >1,500</ix:nonFraction
+          >)
+        </td>
+        <td>
+          <ix:nonFraction
+            name="core:TotalAssetsLessCurrentLiabilities"
+            contextRef="py_i"
+            unitRef="GBP"
+            decimals="0"
+            >900</ix:nonFraction
+          >
+        </td>
+      </tr>
+      <tr>
+        <td>Accruals and deferred income</td>
+        <td>
+          (<ix:nonFraction
+            name="core:AccruedLiabilitiesNotExpressedWithinCreditorsSubtotal"
+            contextRef="cy_i"
+            unitRef="GBP"
+            decimals="0"
+            >1,200</ix:nonFraction
+          >)
+        </td>
+        <td>
+          (<ix:nonFraction
+            name="core:AccruedLiabilitiesNotExpressedWithinCreditorsSubtotal"
+            contextRef="py_i"
+            unitRef="GBP"
+            decimals="0"
+            >1,000</ix:nonFraction
+          >)
+        </td>
+      </tr>
+      <tr>
+        <td>Net liabilities</td>
+        <td>
+          (<ix:nonFraction
+            name="core:NetAssetsLiabilities"
+            contextRef="cy_i"
+            unitRef="GBP"
+            decimals="0"
+            sign="-"
+            >2,700</ix:nonFraction
+          >)
+        </td>
+        <td>
+          (<ix:nonFraction
+            name="core:NetAssetsLiabilities"
+            contextRef="py_i"
+            unitRef="GBP"
+            decimals="0"
+            sign="-"
+            >100</ix:nonFraction
+          >)
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Made-up 2016 filing in the OLD UK GAAP 2009 taxonomy: different tag names
+     (CashBankInHand, CreditorsDueWithinOneYear, ShareholderFunds, ...) and no dormant flag. -->
+<html
+  xmlns="http://www.w3.org/1999/xhtml"
+  xmlns:ix="http://www.xbrl.org/2008/inlineXBRL"
+  xmlns:xbrli="http://www.xbrl.org/2003/instance"
+  xmlns:iso4217="http://www.xbrl.org/2003/iso4217"
+  xmlns:uk-gaap="http://www.xbrl.org/uk/gaap/core/2009-09-01"
+  xmlns:uk-bus="http://www.xbrl.org/uk/cd/business/2009-09-01"
+>
+  <head>
+    <title>Old Format Ltd</title>
+  </head>
+  <body>
+    <div style="display: none">
+      <ix:header
+        ><ix:resources>
+          <xbrli:context id="cy"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >01234567</xbrli:identifier
+              ></xbrli:entity
+            >
+            <xbrli:period
+              ><xbrli:startDate>2016-01-01</xbrli:startDate
+              ><xbrli:endDate>2016-12-31</xbrli:endDate></xbrli:period
+            ></xbrli:context
+          >
+          <xbrli:context id="cy_i"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >01234567</xbrli:identifier
+              ></xbrli:entity
+            >
+            <xbrli:period
+              ><xbrli:instant>2016-12-31</xbrli:instant></xbrli:period
+            ></xbrli:context
+          >
+          <xbrli:context id="py_i"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >01234567</xbrli:identifier
+              ></xbrli:entity
+            >
+            <xbrli:period
+              ><xbrli:instant>2015-12-31</xbrli:instant></xbrli:period
+            ></xbrli:context
+          >
+          <xbrli:unit id="GBP"
+            ><xbrli:measure>iso4217:GBP</xbrli:measure></xbrli:unit
+          >
+        </ix:resources></ix:header
+      >
+    </div>
+    <p>
+      <ix:nonNumeric
+        name="uk-bus:EntityCurrentLegalOrRegisteredName"
+        contextRef="cy"
+        >OLD FORMAT LIMITED</ix:nonNumeric
+      >
+    </p>
+    <table>
+      <tr>
+        <td>Tangible fixed assets</td>
+        <td>
+          <ix:nonFraction
+            name="uk-gaap:TangibleFixedAssets"
+            contextRef="cy_i"
+            unitRef="GBP"
+            decimals="0"
+            format="ixt:numcommadot"
+            >3,000</ix:nonFraction
+          >
+        </td>
+      </tr>
+      <tr>
+        <td>Fixed assets</td>
+        <td>
+          <ix:nonFraction
+            name="uk-gaap:FixedAssets"
+            contextRef="cy_i"
+            unitRef="GBP"
+            decimals="0"
+            format="ixt:numcommadot"
+            >3,000</ix:nonFraction
+          >
+        </td>
+      </tr>
+      <tr>
+        <td>Stocks</td>
+        <td>
+          <ix:nonFraction
+            name="uk-gaap:StocksInventory"
+            contextRef="cy_i"
+            unitRef="GBP"
+            decimals="0"
+            format="ixt:numcommadot"
+            >1,000</ix:nonFraction
+          >
+        </td>
+      </tr>
+      <tr>
+        <td>Debtors</td>
+        <td>
+          <ix:nonFraction
+            name="uk-gaap:Debtors"
+            contextRef="cy_i"
+            unitRef="GBP"
+            decimals="0"
+            format="ixt:numcommadot"
+            >2,500</ix:nonFraction
+          >
+        </td>
+      </tr>
+      <tr>
+        <td>Cash at bank and in hand</td>
+        <td>
+          <ix:nonFraction
+            name="uk-gaap:CashBankInHand"
+            contextRef="cy_i"
+            unitRef="GBP"
+            decimals="0"
+            format="ixt:numcommadot"
+            >7,000</ix:nonFraction
+          >
+        </td>
+        <td>
+          <ix:nonFraction
+            name="uk-gaap:CashBankInHand"
+            contextRef="py_i"
+            unitRef="GBP"
+            decimals="0"
+            format="ixt:numcommadot"
+            >5,500</ix:nonFraction
+          >
+        </td>
+      </tr>
+      <tr>
+        <td>Current assets</td>
+        <td>
+          <ix:nonFraction
+            name="uk-gaap:CurrentAssets"
+            contextRef="cy_i"
+            unitRef="GBP"
+            decimals="0"
+            format="ixt:numcommadot"
+            >10,500</ix:nonFraction
+          >
+        </td>
+      </tr>
+      <tr>
+        <td>Creditors due within one year</td>
+        <td>
+          <ix:nonFraction
+            name="uk-gaap:CreditorsDueWithinOneYear"
+            contextRef="cy_i"
+            unitRef="GBP"
+            decimals="0"
+            format="ixt:numcommadot"
+            >4,000</ix:nonFraction
+          >
+        </td>
+      </tr>
+      <tr>
+        <td>Net current assets</td>
+        <td>
+          <ix:nonFraction
+            name="uk-gaap:NetCurrentAssetsLiabilities"
+            contextRef="cy_i"
+            unitRef="GBP"
+            decimals="0"
+            format="ixt:numcommadot"
+            >6,500</ix:nonFraction
+          >
+        </td>
+      </tr>
+      <tr>
+        <td>Total assets less current liabilities</td>
+        <td>
+          <ix:nonFraction
+            name="uk-gaap:TotalAssetsLessCurrentLiabilities"
+            contextRef="cy_i"
+            unitRef="GBP"
+            decimals="0"
+            format="ixt:numcommadot"
+            >9,500</ix:nonFraction
+          >
+        </td>
+      </tr>
+      <tr>
+        <td>Creditors due after one year</td>
+        <td>
+          <ix:nonFraction
+            name="uk-gaap:CreditorsDueAfterOneYear"
+            contextRef="cy_i"
+            unitRef="GBP"
+            decimals="0"
+            format="ixt:numcommadot"
+            >2,000</ix:nonFraction
+          >
+        </td>
+      </tr>
+      <tr>
+        <td>Provisions</td>
+        <td>
+          <ix:nonFraction
+            name="uk-gaap:ProvisionsForLiabilitiesCharges"
+            contextRef="cy_i"
+            unitRef="GBP"
+            decimals="0"
+            format="ixt:numcommadot"
+            >500</ix:nonFraction
+          >
+        </td>
+      </tr>
+      <tr>
+        <td>Net assets</td>
+        <td>
+          <ix:nonFraction
+            name="uk-gaap:NetAssetsLiabilitiesIncludingPensionAssetLiability"
+            contextRef="cy_i"
+            unitRef="GBP"
+            decimals="0"
+            format="ixt:numcommadot"
+            >7,000</ix:nonFraction
+          >
+        </td>
+      </tr>
+      <tr>
+        <td>Shareholders' funds</td>
+        <td>
+          <ix:nonFraction
+            name="uk-gaap:ShareholderFunds"
+            contextRef="cy_i"
+            unitRef="GBP"
+            decimals="0"
+            format="ixt:numcommadot"
+            >7,000</ix:nonFraction
+          >
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

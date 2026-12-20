@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Made-up plain XBRL filing (about 0.75% of the 2017 files are .xml like this). -->
+<xbrli:xbrl xmlns:xbrli="http://www.xbrl.org/2003/instance"
+            xmlns:iso4217="http://www.xbrl.org/2003/iso4217"
+            xmlns:uk-gaap="http://www.xbrl.org/uk/gaap/core/2009-09-01"
+            xmlns:uk-bus="http://www.xbrl.org/uk/cd/business/2009-09-01">
+  <xbrli:context id="cy"><xbrli:entity><xbrli:identifier scheme="http://www.companieshouse.gov.uk/">07654321</xbrli:identifier></xbrli:entity>
+    <xbrli:period><xbrli:startDate>2015-12-01</xbrli:startDate><xbrli:endDate>2016-11-30</xbrli:endDate></xbrli:period></xbrli:context>
+  <xbrli:context id="cy_i"><xbrli:entity><xbrli:identifier scheme="http://www.companieshouse.gov.uk/">07654321</xbrli:identifier></xbrli:entity>
+    <xbrli:period><xbrli:instant>2016-11-30</xbrli:instant></xbrli:period></xbrli:context>
+  <xbrli:unit id="GBP"><xbrli:measure>iso4217:GBP</xbrli:measure></xbrli:unit>
+  <uk-bus:EntityCurrentLegalOrRegisteredName contextRef="cy">PLAIN XBRL LIMITED</uk-bus:EntityCurrentLegalOrRegisteredName>
+  <uk-gaap:CashBankInHand contextRef="cy_i" unitRef="GBP" decimals="0">1500</uk-gaap:CashBankInHand>
+  <uk-gaap:CurrentAssets contextRef="cy_i" unitRef="GBP" decimals="0">3000</uk-gaap:CurrentAssets>
+  <uk-gaap:NetCurrentAssetsLiabilities contextRef="cy_i" unitRef="GBP" decimals="0">-250</uk-gaap:NetCurrentAssetsLiabilities>
+</xbrli:xbrl>
