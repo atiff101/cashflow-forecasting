@@ -155,6 +155,7 @@ def _read_contexts(root):
             dims.add((local_name(member.get("dimension")), local_name((member.text or "").strip())))
         for member in ctx.iter("{*}typedMember"):
             dims.add((local_name(member.get("dimension")), "typed:" + _clean_text(member, 50)))
+        dims.discard(("OriginalRevisedDataDimension", "Original"))
         contexts[ctx.get("id")] = (start_date, end_date, frozenset(dims))
     return contexts
 
