@@ -20,9 +20,5 @@ Two are already here, checked against the printed balance sheets on 17 Dec 2026:
 - `Prod224_2608_13714036_20231231.html` North Star Holdings Group Ltd: filed on
   the Companies House web form, 13-month periods, most lines shown as 0
 
-Add about eight more, with different shapes: a micro-entity, a small
-company with full accounts, one with net liabilities, a dormant company, a CIC,
-one from 2017 in the old format.
-
 Companies House accounts data is public under the Open Government Licence, so
 it's fine to keep these files in the repository.

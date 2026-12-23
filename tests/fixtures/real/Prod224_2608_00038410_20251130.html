@@ -1,0 +1,1986 @@
+<?xml version="1.0" encoding="utf-8"?>
+<html
+  xmlns="http://www.w3.org/1999/xhtml"
+  xmlns:link="http://www.xbrl.org/2003/linkbase"
+  xmlns:types="http://xbrl.frc.org.uk/general/2026-01-01/types"
+  xmlns:xbrli="http://www.xbrl.org/2003/instance"
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  xmlns:uk-ref="http://xbrl.frc.org.uk/general/2026-01-01/ref"
+  xmlns:common="http://xbrl.frc.org.uk/general/2026-01-01/common"
+  xmlns:nonnum="http://www.xbrl.org/dtr/type/non-numeric"
+  xmlns:xbrldt="http://xbrl.org/2005/xbrldt"
+  xmlns:xl="http://www.xbrl.org/2003/XLink"
+  xmlns:curr="http://xbrl.frc.org.uk/cd/2026-01-01/currencies"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:countries="http://xbrl.frc.org.uk/cd/2026-01-01/countries"
+  xmlns:lang="http://xbrl.frc.org.uk/cd/2026-01-01/languages"
+  xmlns:bus="http://xbrl.frc.org.uk/cd/2026-01-01/business"
+  xmlns:accrep="http://xbrl.frc.org.uk/reports/2026-01-01/accrep"
+  xmlns:num="http://www.xbrl.org/dtr/type/numeric"
+  xmlns:ref="http://www.xbrl.org/2006/ref"
+  xmlns:aurep="http://xbrl.frc.org.uk/reports/2026-01-01/aurep"
+  xmlns:Q1="http://xbrl.org/2005/xbrldt"
+  xmlns:Q2="http://www.xbrl.org/dtr/type/non-numeric"
+  xmlns:direp="http://xbrl.frc.org.uk/reports/2026-01-01/direp"
+  xmlns:dtr2022="http://www.xbrl.org/dtr/type/2022-03-31"
+  xmlns:gen="http://xbrl.org/2008/generic"
+  xmlns:core="http://xbrl.frc.org.uk/fr/2026-01-01/core"
+  xmlns:cic="http://xbrl.frc.org.uk/cic/2026-01-01"
+  xmlns:dsep="http://xbrl.frc.org.uk/dsep/2026-01-01"
+  xmlns:FRS-102="http://xbrl.frc.org.uk/FRS-102/2026-01-01"
+  xmlns:secr="http://xbrl.frc.org.uk/reports/2026-01-01/direp"
+  xmlns:ix="http://www.xbrl.org/2013/inlineXBRL"
+  xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2010-04-20"
+  xmlns:iso4217="http://www.xbrl.org/2003/iso4217"
+  xmlns:SI="https://www.xbrl.org/utr/conf"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:fn="http://www.w3.org/2005/xpath-functions"
+  xmlns:xbrldi="http://xbrl.org/2006/xbrldi"
+>
+  <head>
+    <meta
+      content="application/xhtml+xml; charset=UTF-8"
+      http-equiv="Content-Type"
+    />
+    <title>THE_PRIORY_DOOR_GROUP_LIM - Accounts</title>
+    <style type="text/css">
+      @page land {
+        size: landscape;
+      }
+      @page port {
+        size: portrait;
+      }
+      .pageFirst {
+        page-break-after: always;
+        background-color: white;
+        border-top: 1px solid black;
+        border-bottom: 1px solid black;
+        border-left: 1px solid black;
+        border-right: 1px solid black;
+      }
+      .portraitPage {
+        page: port;
+        width: 21cm;
+        height: 29.7cm;
+        page-break-after: always;
+        background-color: white;
+        border-top: 1px solid black;
+        border-bottom: 1px solid black;
+        border-left: 1px solid black;
+        border-right: 1px solid black;
+        position: relative;
+      }
+      .landscapePage {
+        page: land;
+        width: 29.7cm;
+        height: 21cm;
+        page-break-after: always;
+        background-color: white;
+        border-top: 1px solid black;
+        border-bottom: 1px solid black;
+        border-left: 1px solid black;
+        border-right: 1px solid black;
+        position: relative;
+      }
+      a.tooltip {
+        color: black;
+        text-decoration: none;
+      }
+      a.tooltip span {
+        display: none;
+      }
+      a.tooltip:hover span {
+        display: inline;
+        position: absolute;
+        z-index: 5002;
+        background: #ffffff;
+      }
+      a.anchor {
+        color: blue;
+      }
+      a.tooltipRTF {
+        color: black;
+        text-decoration: none;
+        display: none;
+      }
+      span:hover a.tooltipRTF {
+        display: block;
+        position: absolute;
+        background: #ffffff;
+      }
+      span.tooltipRTFtext {
+        position: absolute;
+        left: 10;
+        width: 200;
+        border: 1pt solid black;
+        text-align: left;
+        font-weight: normal;
+        z-index: 5002;
+        bottom: 20;
+        font-family: Arial;
+        font-size: 9;
+        background-color: #ffffcc;
+      }
+      .c,
+      .crn,
+      .cjn,
+      .cln,
+      .ccn,
+      .crb,
+      .cjb,
+      .clb,
+      .ccb,
+      .crni,
+      .cjni,
+      .clni,
+      .ccni,
+      .crbi,
+      .cjbi,
+      .clbi,
+      .ccbi {
+        position: absolute;
+        word-wrap: break-word;
+      }
+      .crn,
+      .cjn,
+      .cln,
+      .ccn,
+      .crni,
+      .cjni,
+      .clni,
+      .ccni {
+        font-weight: normal;
+      }
+      .crb,
+      .clb,
+      .cjb,
+      .ccb,
+      .crbi,
+      .cjbi,
+      .clbi,
+      .ccbi {
+        font-weight: bold;
+      }
+      .crni,
+      .cjni,
+      .clni,
+      .ccni,
+      .crbi,
+      .cjbi,
+      .clbi,
+      .ccbi {
+        font-style: italic;
+      }
+      .crn,
+      .crb,
+      .crni,
+      .crbi {
+        text-align: right;
+      }
+      .cln,
+      .clb,
+      .clni,
+      .clbi {
+        text-align: left;
+      }
+      .ccn,
+      .ccb,
+      .ccni,
+      .ccbi {
+        text-align: center;
+      }
+      .cjn,
+      .cjb,
+      .cjni,
+      .cjbi {
+        text-align: justify;
+      }
+      .fn0 {
+        font-size: 0px;
+      }
+      .fn1 {
+        font-size: 9.6px;
+        font-family: FoundrySterling-Medium;
+      }
+      .fn2 {
+        font-size: 10.7px;
+        font-family: FoundrySterling-Medium;
+      }
+      .fn3 {
+        font-size: 6.4px;
+        font-family: FoundrySterling-Medium;
+      }
+      .fn4 {
+        font-size: 9.6px;
+        font-family: Arial;
+      }
+      .fn5 {
+        font-size: 0px;
+        font-family: Arial;
+      }
+      .sln {
+        border-top: 1px solid black;
+      }
+      .dln {
+        border-top: 4px double black;
+      }
+      .u {
+        text-decoration: underline;
+      }
+      ul,
+      li {
+        margin-top: 0px;
+        margin-bottom: 0px;
+        margin-right: 0px;
+        margin-left: 8px;
+        padding-top: 0px;
+        padding-bottom: 0px;
+        padding-right: 0px;
+        padding-left: 8px;
+      }
+    </style>
+  </head>
+  <body xml:lang="en" style="background-color: white">
+    <div class="pageFirst" style="height: 727pt; width: 516pt">
+      <div
+        class="clb fn1"
+        style="top: 31.08pt; left: 46.61pt; width: 423.77pt"
+      ></div>
+      <div class="crb fn1" style="top: 51.36pt; left: 43.61pt; width: 420.55pt">
+        <ix:nonNumeric
+          contextRef="C"
+          name="bus:CountryFormationOrIncorporation"
+        ></ix:nonNumeric
+        >Company registration number
+        <ix:nonNumeric
+          contextRef="C"
+          name="bus:UKCompaniesHouseRegisteredNumber"
+          >00038410</ix:nonNumeric
+        >
+        (England and Wales)
+      </div>
+      <div
+        class="ccb fn2"
+        style="top: 153.72pt; left: 46.61pt; width: 420.55pt"
+      >
+        <ix:nonNumeric
+          contextRef="C"
+          name="bus:EntityCurrentLegalOrRegisteredName"
+          >THE PRIORY DOOR GROUP LIMITED</ix:nonNumeric
+        >
+      </div>
+      <div
+        class="ccb fn2"
+        style="top: 174.78pt; left: 46.61pt; width: 420.55pt"
+      >
+        <ix:nonNumeric contextRef="C" name="bus:ReportTitle"
+          >UNAUDITED FINANCIAL STATEMENTS</ix:nonNumeric
+        >
+      </div>
+      <div
+        class="ccb fn2"
+        style="top: 195.84pt; left: 46.61pt; width: 420.55pt"
+      >
+        FOR THE YEAR ENDED 30 NOVEMBER 2025
+      </div>
+      <div
+        class="ccb fn2"
+        style="top: 217.04pt; left: 46.61pt; width: 420.55pt"
+      >
+        PAGES FOR FILING WITH REGISTRAR
+      </div>
+    </div>
+    <div class="portraitPage" style="height: 727pt; width: 516pt">
+      <div
+        class="clb fn1"
+        style="top: 31.08pt; left: 46.61pt; width: 423.77pt"
+      ></div>
+      <div class="clb fn1" style="top: 40.39pt; left: 46.61pt; width: 423.77pt">
+        <ix:nonNumeric
+          contextRef="C"
+          name="bus:EntityCurrentLegalOrRegisteredName"
+          >THE PRIORY DOOR GROUP LIMITED</ix:nonNumeric
+        >
+      </div>
+      <div
+        class="clb fn1"
+        style="top: 49.72pt; left: 46.61pt; width: 423.77pt"
+      ></div>
+      <div class="clb fn1" style="top: 59.04pt; left: 46.61pt; width: 423.77pt">
+        CONTENTS
+      </div>
+      <div
+        class="cln fn3"
+        style="top: 68.36pt; left: 46.61pt; width: 420.77pt"
+      ></div>
+      <div
+        class="clb fn1"
+        style="top: 74.58pt; left: 46.61pt; width: 423.77pt"
+      ></div>
+      <div
+        class="cln fn0 sln"
+        style="top: 83.9pt; left: 46.61pt; width: 420.77pt"
+      ></div>
+      <div
+        class="cln fn0 sln"
+        style="top: 695.49pt; left: 46.61pt; width: 420.77pt"
+      ></div>
+      <div class="clb fn1" style="top: 107.82pt; left: 409.6pt; width: 60.79pt">
+        PAGE
+      </div>
+      <div
+        class="cln fn1"
+        style="top: 139.06pt; left: 46.61pt; width: 362.98pt"
+      >
+        Balance sheet
+      </div>
+      <div class="cln fn1" style="top: 139.06pt; left: 409.6pt; width: 57.79pt">
+        1
+      </div>
+      <div
+        class="cln fn1"
+        style="top: 180.54pt; left: 46.61pt; width: 362.98pt"
+      >
+        Notes to the financial statements
+      </div>
+      <div class="cln fn1" style="top: 180.54pt; left: 409.6pt; width: 57.79pt">
+        2 - 3
+      </div>
+    </div>
+    <div class="portraitPage" style="height: 727pt; width: 516pt">
+      <div
+        class="clb fn1"
+        style="top: 31.08pt; left: 46.61pt; width: 423.77pt"
+      ></div>
+      <div class="clb fn1" style="top: 40.39pt; left: 46.61pt; width: 423.77pt">
+        <ix:nonNumeric
+          contextRef="C"
+          name="bus:EntityCurrentLegalOrRegisteredName"
+          >THE PRIORY DOOR GROUP LIMITED</ix:nonNumeric
+        >
+      </div>
+      <div
+        class="clb fn1"
+        style="top: 49.72pt; left: 46.61pt; width: 423.77pt"
+      ></div>
+      <div class="clb fn1" style="top: 59.04pt; left: 46.61pt; width: 423.77pt">
+        BALANCE SHEET
+      </div>
+      <div
+        class="cln fn3"
+        style="top: 68.36pt; left: 46.61pt; width: 420.77pt"
+      ></div>
+      <div class="clb fn1" style="top: 74.58pt; left: 46.61pt; width: 423.77pt">
+        <div style="display: inline">
+          AS AT 30 NOVEMBER 2025
+          <div style="display: none">
+            <ix:nonNumeric
+              contextRef="B"
+              format="ixt:datelonguk"
+              name="bus:BalanceSheetDate"
+              >30 November 2025</ix:nonNumeric
+            >
+          </div>
+        </div>
+      </div>
+      <div
+        class="clb fn1"
+        style="top: 83.9pt; left: 46.61pt; width: 423.77pt"
+      ></div>
+      <div
+        class="cln fn0 sln"
+        style="top: 93.22pt; left: 46.61pt; width: 420.77pt"
+      ></div>
+      <div
+        class="cln fn0 sln"
+        style="top: 695.49pt; left: 46.61pt; width: 420.77pt"
+      ></div>
+      <div
+        class="ccn fn4"
+        style="top: 701.96pt; left: 46.61pt; width: 420.77pt"
+      >
+        - 1 -
+      </div>
+      <div
+        class="clb fn1"
+        style="top: 106.91pt; left: 297.71pt; width: 59.56pt"
+      >
+        2025
+      </div>
+      <div
+        class="clb fn1"
+        style="top: 106.91pt; left: 410.83pt; width: 59.55pt"
+      >
+        2024
+      </div>
+      <div class="ccb fn1" style="top: 117.7pt; left: 206.98pt; width: 37.17pt">
+        Notes
+      </div>
+      <div class="crb fn1" style="top: 117.7pt; left: 238.15pt; width: 59.56pt">
+        £
+      </div>
+      <div class="crb fn1" style="top: 117.7pt; left: 294.71pt; width: 59.56pt">
+        £
+      </div>
+      <div class="crb fn1" style="top: 117.7pt; left: 351.27pt; width: 59.55pt">
+        £
+      </div>
+      <div class="crb fn1" style="top: 117.7pt; left: 407.83pt; width: 59.55pt">
+        £
+      </div>
+      <div
+        class="cln fn5"
+        style="top: 117.7pt; left: 468.03pt; width: 0.65pt"
+      ></div>
+      <div
+        class="clb fn1"
+        style="top: 148.95pt; left: 46.61pt; width: 163.36pt"
+      >
+        CAPITAL AND RESERVES
+      </div>
+      <div
+        class="cln fn1"
+        style="top: 159.74pt; left: 46.61pt; width: 160.36pt"
+      >
+        Called up share capital
+      </div>
+      <div
+        class="ccb fn1"
+        style="top: 159.74pt; left: 206.98pt; width: 37.17pt"
+      >
+        3
+      </div>
+      <div
+        class="crb fn1"
+        style="top: 159.74pt; left: 294.71pt; width: 59.56pt"
+      >
+        <ix:nonFraction
+          contextRef="B_XV_XW"
+          decimals="0"
+          scale="0"
+          unitRef="GBP"
+          format="ixt:numcommadot"
+          name="core:Equity"
+          >71,000</ix:nonFraction
+        >
+      </div>
+      <div
+        class="crn fn1"
+        style="top: 159.74pt; left: 410.83pt; width: 56.55pt"
+      >
+        <ix:nonFraction
+          contextRef="E_XV_XW"
+          decimals="0"
+          scale="0"
+          unitRef="GBP"
+          format="ixt:numcommadot"
+          name="core:Equity"
+          >71,000</ix:nonFraction
+        >
+      </div>
+      <div
+        class="cln fn1"
+        style="top: 170.53pt; left: 46.61pt; width: 160.36pt"
+      >
+        Profit and loss reserves
+      </div>
+      <div
+        class="ccb fn1"
+        style="top: 170.53pt; left: 206.98pt; width: 37.17pt"
+      ></div>
+      <div
+        class="crb fn1"
+        style="top: 170.53pt; left: 297.57pt; width: 59.56pt"
+      >
+        (<ix:nonFraction
+          contextRef="B_XV_YD"
+          decimals="0"
+          scale="0"
+          unitRef="GBP"
+          sign="-"
+          format="ixt:numcommadot"
+          name="core:Equity"
+          >71,000</ix:nonFraction
+        >)
+      </div>
+      <div
+        class="crn fn1"
+        style="top: 170.53pt; left: 413.18pt; width: 56.55pt"
+      >
+        (<ix:nonFraction
+          contextRef="E_XV_YD"
+          decimals="0"
+          scale="0"
+          unitRef="GBP"
+          sign="-"
+          format="ixt:numcommadot"
+          name="core:Equity"
+          >71,000</ix:nonFraction
+        >)
+      </div>
+      <div
+        class="cln fn0 sln"
+        style="top: 185.98pt; left: 329.82pt; width: 24.45pt"
+      ></div>
+      <div
+        class="cln fn0 sln"
+        style="top: 185.98pt; left: 442.94pt; width: 24.45pt"
+      ></div>
+      <div
+        class="clb fn1"
+        style="top: 192.11pt; left: 46.61pt; width: 197.53pt"
+      >
+        TOTAL EQUITY
+      </div>
+      <div
+        class="crb fn1"
+        style="top: 192.11pt; left: 294.71pt; width: 59.56pt"
+      >
+        <div style="display: inline">
+          -
+          <div style="display: none">
+            <ix:nonFraction
+              contextRef="B"
+              decimals="0"
+              scale="0"
+              unitRef="GBP"
+              format="ixt:numcommadot"
+              name="core:Equity"
+              >0</ix:nonFraction
+            >
+          </div>
+        </div>
+      </div>
+      <div
+        class="crn fn1"
+        style="top: 192.11pt; left: 410.83pt; width: 56.55pt"
+      >
+        <div style="display: inline">
+          -
+          <div style="display: none">
+            <ix:nonFraction
+              contextRef="E"
+              decimals="0"
+              scale="0"
+              unitRef="GBP"
+              format="ixt:numcommadot"
+              name="core:Equity"
+              >0</ix:nonFraction
+            >
+          </div>
+        </div>
+      </div>
+      <div
+        class="cln fn0 dln"
+        style="top: 207.56pt; left: 329.82pt; width: 24.45pt"
+      ></div>
+      <div
+        class="cln fn0 dln"
+        style="top: 207.56pt; left: 442.94pt; width: 24.45pt"
+      ></div>
+      <div
+        class="cln"
+        style="
+          top: 225pt;
+          left: 47pt;
+          width: 421pt;
+          text-align: justify;
+          font-family: FoundrySterling-Medium;
+          font-size: 7.2pt;
+        "
+      >
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <ix:nonNumeric
+            contextRef="C"
+            name="direp:StatementThatCompanyEntitledToExemptionFromAuditUnderSection480CompaniesAct2006RelatingToDormantCompanies"
+            ><span class="fn1"
+              >For the financial year ended 30 November 2025 the company was
+              entitled to exemption from audit under section 480 of the
+              Companies Act 2006 relating to dormant companies.</span
+            ></ix:nonNumeric
+          >
+        </p>
+      </div>
+      <div
+        class="cln"
+        style="
+          top: 255pt;
+          left: 47pt;
+          width: 421pt;
+          text-align: justify;
+          font-family: FoundrySterling-Medium;
+          font-size: 7.2pt;
+        "
+      >
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <ix:nonNumeric
+            contextRef="C"
+            name="direp:StatementThatMembersHaveNotRequiredCompanyToObtainAnAudit"
+            continuedAt="C_ZX_0"
+            ><span class="fn1">T</span></ix:nonNumeric
+          ><span class="fn1"></span
+          ><ix:continuation id="C_ZX_0" continuedAt="C_ZX_1"
+            ><span class="fn1"
+              >he member has not required the company to obtain an audit of its
+              financial statements for the year in question in accordance with
+              section 476</span
+            ></ix:continuation
+          ><span class="fn1"></span
+          ><ix:continuation id="C_ZX_1"
+            ><span class="fn1">.</span></ix:continuation
+          >
+        </p>
+      </div>
+      <div
+        class="cln"
+        style="
+          top: 285pt;
+          left: 47pt;
+          width: 421pt;
+          text-align: justify;
+          font-family: FoundrySterling-Medium;
+          font-size: 7.2pt;
+        "
+      >
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <ix:nonNumeric
+            contextRef="C"
+            name="direp:StatementThatDirectorsAcknowledgeTheirResponsibilitiesUnderCompaniesAct"
+            ><span class="fn1"
+              >The directors acknowledge their responsibilities for complying
+              with the requirements of the Companies Act 2006 with respect to
+              accounting records and the preparation of financial
+              statements.</span
+            ></ix:nonNumeric
+          >
+        </p>
+      </div>
+      <div
+        class="cln"
+        style="
+          top: 316pt;
+          left: 47pt;
+          width: 421pt;
+          text-align: justify;
+          font-family: FoundrySterling-Medium;
+          font-size: 7.2pt;
+        "
+      >
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <ix:nonNumeric
+            contextRef="C"
+            name="direp:StatementThatAccountsHaveBeenPreparedInAccordanceWithProvisionsSmallCompaniesRegime"
+            ><span class="fn1"
+              >These financial statements have been prepared and delivered in
+              accordance with the provisions applicable to companies subject to
+              the small companies regime.</span
+            ></ix:nonNumeric
+          >
+        </p>
+      </div>
+      <div
+        class="cln"
+        style="
+          top: 346pt;
+          left: 47pt;
+          width: 421pt;
+          text-align: justify;
+          font-family: FoundrySterling-Medium;
+          font-size: 7.2pt;
+        "
+      >
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <ix:nonNumeric
+            contextRef="C"
+            name="direp:EntityHasTakenExemptionUnderCompaniesActInNotPublishingItsOwnProfitLossAccountTruefalse"
+            ><span class="fn1"
+              ><ix:exclude
+                >The directors of the company have elected not to include a copy
+                of the profit and loss account within the financial
+                statements.</ix:exclude
+              ><span style="display: none">true</span></span
+            ></ix:nonNumeric
+          >
+        </p>
+      </div>
+      <div
+        class="cjn fn1"
+        style="top: 376.41pt; left: 46.61pt; width: 420.77pt"
+      >
+        The financial statements were approved by the board of directors and
+        authorised for issue on
+        <ix:nonNumeric
+          contextRef="B"
+          format="ixt:datelonguk"
+          name="core:DateAuthorisationFinancialStatementsForIssue"
+          >10 August 2026</ix:nonNumeric
+        >
+        and are signed on its behalf by:
+      </div>
+      <div
+        class="cln fn1"
+        style="top: 427.21pt; left: 46.61pt; width: 187.75pt"
+      >
+        <ix:nonNumeric
+          contextRef="C_YE_YF"
+          name="core:DirectorSigningFinancialStatements"
+        ></ix:nonNumeric
+        >Mrs S S Hunt
+      </div>
+      <div class="clb fn1" style="top: 438pt; left: 46.61pt; width: 190.75pt">
+        DIRECTOR
+      </div>
+      <div
+        class="cln fn1"
+        style="top: 459.03pt; left: 46.61pt; width: 420.77pt"
+      >
+        <ix:nonNumeric
+          contextRef="C"
+          name="bus:CountryFormationOrIncorporation"
+        ></ix:nonNumeric
+        >Company registration number
+        <ix:nonNumeric
+          contextRef="C"
+          name="bus:UKCompaniesHouseRegisteredNumber"
+          >00038410</ix:nonNumeric
+        >
+        (England and Wales)
+      </div>
+    </div>
+    <div class="portraitPage" style="height: 727pt; width: 516pt">
+      <div
+        class="clb fn1"
+        style="top: 31.08pt; left: 46.61pt; width: 423.77pt"
+      ></div>
+      <div class="clb fn1" style="top: 40.39pt; left: 46.61pt; width: 423.77pt">
+        <ix:nonNumeric
+          contextRef="C"
+          name="bus:EntityCurrentLegalOrRegisteredName"
+          >THE PRIORY DOOR GROUP LIMITED</ix:nonNumeric
+        >
+      </div>
+      <div
+        class="clb fn1"
+        style="top: 49.72pt; left: 46.61pt; width: 423.77pt"
+      ></div>
+      <div class="clb fn1" style="top: 59.04pt; left: 46.61pt; width: 423.77pt">
+        NOTES TO THE FINANCIAL STATEMENTS
+      </div>
+      <div
+        class="cln fn3"
+        style="top: 68.36pt; left: 46.61pt; width: 420.77pt"
+      ></div>
+      <div class="clb fn1" style="top: 74.58pt; left: 46.61pt; width: 423.77pt">
+        FOR THE YEAR ENDED 30 NOVEMBER 2025
+      </div>
+      <div
+        class="clb fn1"
+        style="top: 83.9pt; left: 46.61pt; width: 423.77pt"
+      ></div>
+      <div
+        class="cln fn0 sln"
+        style="top: 93.22pt; left: 46.61pt; width: 420.77pt"
+      ></div>
+      <div
+        class="cln fn0 sln"
+        style="top: 695.49pt; left: 46.61pt; width: 420.77pt"
+      ></div>
+      <div
+        class="ccn fn4"
+        style="top: 701.96pt; left: 46.61pt; width: 420.77pt"
+      >
+        - 2 -
+      </div>
+      <div class="clb fn1" style="top: 106.91pt; left: 46.61pt; width: 24.12pt">
+        1
+      </div>
+      <div
+        class="clb fn1"
+        style="top: 106.91pt; left: 67.73pt; width: 402.65pt"
+      >
+        ACCOUNTING POLICIES
+      </div>
+      <div
+        class="cln fn5"
+        style="top: 106.91pt; left: 468.03pt; width: 0.65pt"
+      ></div>
+      <div
+        class="clb fn1"
+        style="top: 127.93pt; left: 67.73pt; width: 402.65pt"
+      >
+        COMPANY INFORMATION
+      </div>
+      <div
+        class="cln"
+        style="
+          top: 139pt;
+          left: 68pt;
+          width: 400pt;
+          text-align: justify;
+          font-family: FoundrySterling-Medium;
+          font-size: 7.2pt;
+        "
+      >
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <span class="fn1">The Priory Door Group Limited is a</span
+          ><span class="fn1"> private </span><span class="fn1">company</span
+          ><span class="fn1"> limited by shares</span
+          ><span class="fn1"> incorporated in </span
+          ><span class="fn1">England and Wales</span><span class="fn1">.</span
+          ><span class="fn1"> </span
+          ><span class="fn1">The registered office is</span
+          ><span class="fn1">
+            Lionel Works, 89-91 Rolfe Street, Smethwick, West Midlands, B66 2AY.
+          </span>
+        </p>
+      </div>
+      <div class="clb fn1" style="top: 169.06pt; left: 46.61pt; width: 24.12pt">
+        1.1
+      </div>
+      <div
+        class="clb fn1"
+        style="top: 169.06pt; left: 67.73pt; width: 402.65pt"
+      >
+        BASIS OF PREPARATION
+      </div>
+      <div
+        class="cln"
+        style="
+          top: 180pt;
+          left: 68pt;
+          width: 400pt;
+          text-align: justify;
+          font-family: FoundrySterling-Medium;
+          font-size: 7.2pt;
+        "
+      >
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <ix:nonNumeric
+            contextRef="C"
+            name="core:StatementComplianceWithApplicableReportingFramework"
+            ><span class="fn1"
+              >These financial statements have been prepared in accordance with
+              FRS 102 “The Financial Reporting Standard applicable in the UK and
+              Republic of Ireland” (“FRS 102”) and the requirements of the
+              Companies Act 2006 as applicable to companies subject to the small
+              companies regime. The disclosure requirements of section 1A of FRS
+              102 have been applied other than where additional disclosure is
+              required to show a true and fair view.</span
+            ></ix:nonNumeric
+          >
+        </p>
+      </div>
+      <div
+        class="cln"
+        style="
+          top: 229pt;
+          left: 68pt;
+          width: 400pt;
+          text-align: justify;
+          font-family: FoundrySterling-Medium;
+          font-size: 7.2pt;
+        "
+      >
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <span class="fn1">The financial statements are prepared in</span
+          ><span class="fn1"> sterling</span
+          ><span class="fn1"
+            >, which is the functional currency of the company. </span
+          ><span class="fn1">Monetary a</span><span class="fn1">mounts </span
+          ><span class="fn1">in these financial statements are </span
+          ><span class="fn1">rounded to the nearest £.</span>
+        </p>
+      </div>
+      <div
+        class="cln"
+        style="
+          top: 259pt;
+          left: 68pt;
+          width: 400pt;
+          text-align: justify;
+          font-family: FoundrySterling-Medium;
+          font-size: 7.2pt;
+        "
+      >
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <ix:nonNumeric
+            contextRef="C"
+            name="core:GeneralDescriptionBasisMeasurementUsedInPreparingFinancialStatements"
+            ><span class="fn1"
+              >The financial statements have been prepared under the historical
+              cost convention. The principal accounting policies adopted are set
+              out below.</span
+            ></ix:nonNumeric
+          >
+        </p>
+      </div>
+      <div class="clb fn1" style="top: 309.99pt; left: 46.61pt; width: 24.12pt">
+        1.2
+      </div>
+      <div
+        class="clb fn1"
+        style="top: 309.99pt; left: 67.73pt; width: 402.65pt"
+      >
+        PROFIT AND LOSS ACCOUNT
+      </div>
+      <div
+        class="cln"
+        style="
+          top: 321pt;
+          left: 68pt;
+          width: 400pt;
+          text-align: justify;
+          font-family: FoundrySterling-Medium;
+          font-size: 7.2pt;
+        "
+      >
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <span class="fn1"
+            >The company has not traded during the year or the preceding
+            financial period. During </span
+          ><span class="fn1">this time,</span
+          ><span class="fn1">
+            the company received no income and incurred no expenditure and
+            therefore no </span
+          ><span class="fn1">Profit and loss account</span
+          ><span class="fn1"> is presented</span
+          ><span class="fn1"> in these financial statements.</span>
+        </p>
+      </div>
+      <div
+        class="cln"
+        style="
+          top: 361pt;
+          left: 68pt;
+          width: 400pt;
+          text-align: justify;
+          font-family: FoundrySterling-Medium;
+          font-size: 7.2pt;
+        "
+      >
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <span class="fn1"
+            >The nature, timing of satisfaction of performance obligations and
+            significant payment terms of the company&apos;s major sources of
+            revenue are as follows:</span
+          >
+        </p>
+      </div>
+      <div class="clb fn1" style="top: 392.34pt; left: 46.61pt; width: 24.12pt">
+        1.3
+      </div>
+      <div
+        class="clb fn1"
+        style="top: 392.34pt; left: 67.73pt; width: 402.65pt"
+      >
+        FINANCIAL INSTRUMENTS
+      </div>
+      <div
+        class="cln"
+        style="
+          top: 403pt;
+          left: 68pt;
+          width: 400pt;
+          text-align: justify;
+          font-family: FoundrySterling-Medium;
+          font-size: 7.2pt;
+        "
+      >
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <ix:nonNumeric
+            contextRef="C"
+            name="core:FinancialInstrumentsClassificationPolicy"
+            continuedAt="C_ZY_0"
+            ><span class="fn1"
+              >The company has elected to apply the provisions of Section 11
+              ‘Basic Financial Instruments’ and Section 12 ‘Other Financial
+              Instruments Issues’ of FRS 102 to all of its financial
+              instruments.
+            </span></ix:nonNumeric
+          >
+        </p>
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <span class="fn1">&#160;</span>
+        </p>
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <ix:continuation id="C_ZY_0" continuedAt="C_ZY_1"
+            ><span class="fn1"
+              >Financial instruments are recognised in the company&apos;s
+              balance sheet when the company becomes party to the contractual
+              provisions of the instrument.</span
+            ></ix:continuation
+          >
+        </p>
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <span class="fn1">&#160;</span>
+        </p>
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <ix:continuation id="C_ZY_1" continuedAt="C_ZY_2"
+            ><span class="fn1"
+              >Financial assets and liabilities are offset</span
+            ></ix:continuation
+          ><span class="fn1"></span
+          ><ix:continuation id="C_ZY_2" continuedAt="C_ZY_3"
+            ><span class="fn1">, with</span></ix:continuation
+          ><span class="fn1"></span
+          ><ix:continuation id="C_ZY_3" continuedAt="C_ZY_4"
+            ><span class="fn1">
+              the net amounts presented in the financial statements</span
+            ></ix:continuation
+          ><span class="fn1"></span
+          ><ix:continuation id="C_ZY_4" continuedAt="C_ZY_5"
+            ><span class="fn1">,</span></ix:continuation
+          ><span class="fn1"></span
+          ><ix:continuation id="C_ZY_5"
+            ><span class="fn1">
+              when there is a legally enforceable right to set off the
+              recognised amounts and there is an intention to settle on a net
+              basis or to realise the asset and settle the liability
+              simultaneously.</span
+            ></ix:continuation
+          >
+        </p>
+      </div>
+      <div
+        class="clbi fn1"
+        style="top: 498.73pt; left: 67.73pt; width: 402.65pt"
+      >
+        Basic financial assets
+      </div>
+      <div
+        class="cln"
+        style="
+          top: 510pt;
+          left: 68pt;
+          width: 400pt;
+          text-align: justify;
+          font-family: FoundrySterling-Medium;
+          font-size: 7.2pt;
+        "
+      >
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <span class="fn1">Basic financial assets, which include </span
+          ><span class="fn1">debtors</span
+          ><span class="fn1">
+            and cash and bank balances, are initially measured at transaction
+            price including transaction costs and are subsequently carried at
+            amortised cost using the effective interest</span
+          ><span class="fn1"> </span
+          ><span class="fn1"
+            >method unless the arrangement constitutes a financing transaction,
+            where the transaction is measured at the present value of the future
+            receipts discounted at a market rate of interest.</span
+          ><span class="fn1">
+            Financial assets classified as receivable within one year are not
+            amortised.</span
+          >
+        </p>
+      </div>
+      <div
+        class="clbi fn1"
+        style="top: 567.83pt; left: 67.73pt; width: 402.65pt"
+      >
+        Classification of financial liabilities
+      </div>
+      <div
+        class="cln"
+        style="
+          top: 579pt;
+          left: 68pt;
+          width: 400pt;
+          text-align: justify;
+          font-family: FoundrySterling-Medium;
+          font-size: 7.2pt;
+        "
+      >
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <span class="fn1"
+            >Financial liabilities and equity instruments are classified
+            according to the substance of the contractual arrangements entered
+            into. An equity instrument is any contract that evidences a residual
+            interest in the assets of the company after deducting all of its
+            liabilities.</span
+          >
+        </p>
+      </div>
+    </div>
+    <div class="portraitPage" style="height: 727pt; width: 516pt">
+      <div
+        class="clb fn1"
+        style="top: 31.08pt; left: 46.61pt; width: 423.77pt"
+      ></div>
+      <div class="clb fn1" style="top: 40.39pt; left: 46.61pt; width: 423.77pt">
+        <ix:nonNumeric
+          contextRef="C"
+          name="bus:EntityCurrentLegalOrRegisteredName"
+          >THE PRIORY DOOR GROUP LIMITED</ix:nonNumeric
+        >
+      </div>
+      <div
+        class="clb fn1"
+        style="top: 49.72pt; left: 46.61pt; width: 423.77pt"
+      ></div>
+      <div class="clb fn1" style="top: 59.04pt; left: 46.61pt; width: 423.77pt">
+        NOTES TO THE FINANCIAL STATEMENTS (CONTINUED)
+      </div>
+      <div
+        class="cln fn3"
+        style="top: 68.36pt; left: 46.61pt; width: 420.77pt"
+      ></div>
+      <div class="clb fn1" style="top: 74.58pt; left: 46.61pt; width: 423.77pt">
+        FOR THE YEAR ENDED 30 NOVEMBER 2025
+      </div>
+      <div
+        class="clb fn1"
+        style="top: 83.9pt; left: 46.61pt; width: 423.77pt"
+      ></div>
+      <div
+        class="cln fn0 sln"
+        style="top: 93.22pt; left: 46.61pt; width: 420.77pt"
+      ></div>
+      <div class="clb fn1" style="top: 106.17pt; left: 46.61pt; width: 24.12pt">
+        1
+      </div>
+      <div
+        class="clb fn1"
+        style="top: 106.17pt; left: 67.73pt; width: 316.33pt"
+      >
+        ACCOUNTING POLICIES
+      </div>
+      <div
+        class="crb fn1"
+        style="top: 106.17pt; left: 378.06pt; width: 89.32pt"
+      >
+        (Continued)
+      </div>
+      <div
+        class="cln fn0 sln"
+        style="top: 695.49pt; left: 46.61pt; width: 420.77pt"
+      ></div>
+      <div
+        class="ccn fn4"
+        style="top: 701.96pt; left: 46.61pt; width: 420.77pt"
+      >
+        - 3 -
+      </div>
+      <div
+        class="clbi fn1"
+        style="top: 128.71pt; left: 67.73pt; width: 402.65pt"
+      >
+        Basic financial liabilities
+      </div>
+      <div
+        class="cln"
+        style="
+          top: 139pt;
+          left: 68pt;
+          width: 400pt;
+          text-align: justify;
+          font-family: FoundrySterling-Medium;
+          font-size: 7.2pt;
+        "
+      >
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <span class="fn1">Basic financial liabilities, including </span
+          ><span class="fn1">creditors</span
+          ><span class="fn1">, bank loans, loans from</span
+          ><span class="fn1"> </span
+          ><span class="fn1"
+            >fellow group companies and preference shares that are classified as
+            debt, are</span
+          ><span class="fn1"> </span
+          ><span class="fn1"
+            >initially recognised at transaction price unless the arrangement
+            constitutes a</span
+          ><span class="fn1"> </span
+          ><span class="fn1"
+            >financing transaction, where the debt instrument is measured at the
+            present value of</span
+          ><span class="fn1"> </span><span class="fn1">the future </span
+          ><span class="fn1">paymen</span
+          ><span class="fn1">ts discounted at a market rate of interest.</span
+          ><span class="fn1">
+            Financial liabilities classified as payable within one year are not
+            amortised.</span
+          >
+        </p>
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <span class="fn1">&#160;</span>
+        </p>
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <span class="fn1"
+            >Debt instruments are subsequently carried at amortised cost, using
+            the effective</span
+          ><span class="fn1"> </span
+          ><span class="fn1">interest rate method.</span>
+        </p>
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <span class="fn1">&#160;</span>
+        </p>
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <span class="fn1">Trade creditors</span
+          ><span class="fn1">
+            are obligations to pay for goods or services that have been
+            acquired</span
+          ><span class="fn1"> </span
+          ><span class="fn1"
+            >in the ordinary course of business from suppliers. A</span
+          ><span class="fn1">m</span
+          ><span class="fn1">ounts payable are classified as</span
+          ><span class="fn1"> </span
+          ><span class="fn1"
+            >current liabilities if payment is due within one year or less. If
+            not, they are presented</span
+          ><span class="fn1"> </span
+          ><span class="fn1">as non-current liabilities. </span
+          ><span class="fn1">Trade creditors </span
+          ><span class="fn1">are recognised initially at transaction price</span
+          ><span class="fn1"> </span
+          ><span class="fn1"
+            >and subsequently measured at amortised cost using the effective
+            interest method.</span
+          >
+        </p>
+      </div>
+      <div class="clb fn1" style="top: 253.75pt; left: 46.61pt; width: 24.12pt">
+        1.4
+      </div>
+      <div
+        class="clb fn1"
+        style="top: 253.75pt; left: 67.73pt; width: 402.65pt"
+      >
+        EQUITY INSTRUMENTS
+      </div>
+      <div
+        class="cln"
+        style="
+          top: 265pt;
+          left: 68pt;
+          width: 400pt;
+          text-align: justify;
+          font-family: FoundrySterling-Medium;
+          font-size: 7.2pt;
+        "
+      >
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <span class="fn1"
+            >Equity instruments issued by the company are recorded at the
+            proceeds received, net of transaction costs. Dividends payable on
+            equity instruments are recognised as liabilities once they are no
+            longer at the discretion of the company.</span
+          >
+        </p>
+      </div>
+      <div class="clb fn1" style="top: 294.88pt; left: 46.61pt; width: 24.12pt">
+        2
+      </div>
+      <div
+        class="clb fn1"
+        style="top: 294.88pt; left: 67.73pt; width: 402.65pt"
+      >
+        EMPLOYEES
+      </div>
+      <div
+        class="cln"
+        style="
+          top: 316pt;
+          left: 68pt;
+          width: 400pt;
+          text-align: justify;
+          font-family: FoundrySterling-Medium;
+          font-size: 7.2pt;
+        "
+      >
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <span class="fn1"
+            >The average monthly number of persons (including directors)
+            employed by the company during the year was:</span
+          >
+        </p>
+      </div>
+      <div
+        class="crb fn1"
+        style="top: 336.92pt; left: 351.27pt; width: 59.56pt"
+      >
+        2025
+      </div>
+      <div
+        class="crb fn1"
+        style="top: 336.92pt; left: 407.83pt; width: 59.55pt"
+      >
+        2024
+      </div>
+      <div
+        class="crb fn1"
+        style="top: 347.71pt; left: 351.27pt; width: 59.56pt"
+      >
+        Number
+      </div>
+      <div
+        class="crb fn1"
+        style="top: 347.71pt; left: 407.83pt; width: 59.55pt"
+      >
+        Number
+      </div>
+      <div
+        class="cln fn5"
+        style="top: 347.71pt; left: 468.03pt; width: 0.65pt"
+      ></div>
+      <div
+        class="cln fn1"
+        style="top: 368.73pt; left: 67.73pt; width: 286.53pt"
+      >
+        Total
+      </div>
+      <div
+        class="crb fn1"
+        style="top: 368.73pt; left: 351.27pt; width: 59.56pt"
+      >
+        <ix:nonFraction
+          contextRef="C"
+          unitRef="Pure"
+          decimals="2"
+          scale="-2"
+          name="core:AverageNumberEmployeesDuringPeriod"
+          >3</ix:nonFraction
+        >
+      </div>
+      <div
+        class="crn fn1"
+        style="top: 368.73pt; left: 410.83pt; width: 56.55pt"
+      >
+        <ix:nonFraction
+          contextRef="F"
+          unitRef="Pure"
+          decimals="2"
+          scale="-2"
+          name="core:AverageNumberEmployeesDuringPeriod"
+          >3</ix:nonFraction
+        >
+      </div>
+      <div
+        class="cln fn0 dln"
+        style="top: 384.18pt; left: 386.38pt; width: 24.45pt"
+      ></div>
+      <div
+        class="cln fn0 dln"
+        style="top: 384.18pt; left: 442.94pt; width: 24.45pt"
+      ></div>
+      <div class="clb fn1" style="top: 400.54pt; left: 46.61pt; width: 24.12pt">
+        3
+      </div>
+      <div
+        class="clb fn1"
+        style="top: 400.54pt; left: 67.73pt; width: 287.66pt"
+      >
+        CALLED UP SHARE CAPITAL
+      </div>
+      <div
+        class="crb fn1"
+        style="top: 411.33pt; left: 349.39pt; width: 59.56pt"
+      >
+        2025
+      </div>
+      <div
+        class="crb fn1"
+        style="top: 411.33pt; left: 405.95pt; width: 61.43pt"
+      >
+        2024
+      </div>
+      <div
+        class="crb fn1"
+        style="top: 422.12pt; left: 349.39pt; width: 59.56pt"
+      >
+        £
+      </div>
+      <div
+        class="crb fn1"
+        style="top: 422.12pt; left: 405.95pt; width: 61.43pt"
+      >
+        £
+      </div>
+      <div
+        class="cln fn5"
+        style="top: 422.12pt; left: 468.03pt; width: 0.65pt"
+      ></div>
+      <div
+        class="clb fn1"
+        style="top: 432.91pt; left: 67.73pt; width: 287.66pt"
+      >
+        ORDINARY SHARE CAPITAL
+      </div>
+      <div class="clb fn1" style="top: 443.7pt; left: 67.73pt; width: 400.78pt">
+        ISSUED AND FULLY PAID
+      </div>
+      <div class="cln fn1" style="top: 454.49pt; left: 67.73pt; width: 228.1pt">
+        69,000 Ordinary of £1 each
+      </div>
+      <div
+        class="crb fn1"
+        style="top: 454.49pt; left: 349.39pt; width: 59.56pt"
+      >
+        <ix:nonFraction
+          contextRef="B_XV_ZD"
+          decimals="0"
+          scale="0"
+          unitRef="GBP"
+          format="ixt:numcommadot"
+          name="core:Equity"
+          >69,000</ix:nonFraction
+        >
+      </div>
+      <div
+        class="crn fn1"
+        style="top: 454.49pt; left: 408.95pt; width: 58.43pt"
+      >
+        <ix:nonFraction
+          contextRef="E_XV_ZD"
+          decimals="0"
+          scale="0"
+          unitRef="GBP"
+          format="ixt:numcommadot"
+          name="core:Equity"
+          >69,000</ix:nonFraction
+        >
+      </div>
+      <div
+        class="cln fn0 sln"
+        style="top: 469.94pt; left: 384.51pt; width: 24.45pt"
+      ></div>
+      <div
+        class="cln fn0 sln"
+        style="top: 469.94pt; left: 442.94pt; width: 24.45pt"
+      ></div>
+      <div
+        class="crb fn1"
+        style="top: 476.07pt; left: 349.39pt; width: 59.56pt"
+      >
+        <ix:nonFraction
+          contextRef="B_XV_ZE"
+          decimals="0"
+          scale="0"
+          unitRef="GBP"
+          format="ixt:numcommadot"
+          name="core:Equity"
+          >69,000</ix:nonFraction
+        >
+      </div>
+      <div
+        class="crn fn1"
+        style="top: 476.07pt; left: 408.95pt; width: 58.43pt"
+      >
+        <ix:nonFraction
+          contextRef="E_XV_ZE"
+          decimals="0"
+          scale="0"
+          unitRef="GBP"
+          format="ixt:numcommadot"
+          name="core:Equity"
+          >69,000</ix:nonFraction
+        >
+      </div>
+      <div
+        class="cln fn0 dln"
+        style="top: 491.53pt; left: 384.51pt; width: 24.45pt"
+      ></div>
+      <div
+        class="cln fn0 dln"
+        style="top: 491.53pt; left: 442.94pt; width: 24.45pt"
+      ></div>
+      <div
+        class="clb fn1"
+        style="top: 497.65pt; left: 67.73pt; width: 287.66pt"
+      >
+        PREFERENCE SHARE CAPITAL
+      </div>
+      <div
+        class="cln fn5"
+        style="top: 497.65pt; left: 353.04pt; width: 0.65pt"
+      ></div>
+      <div
+        class="clb fn1"
+        style="top: 508.44pt; left: 67.73pt; width: 400.78pt"
+      >
+        ISSUED AND FULLY PAID
+      </div>
+      <div
+        class="cln fn1"
+        style="top: 519.24pt; left: 67.73pt; width: 284.66pt"
+      >
+        Preference shares classified as equity
+      </div>
+      <div
+        class="crb fn1"
+        style="top: 519.24pt; left: 349.39pt; width: 59.56pt"
+      >
+        2,000
+      </div>
+      <div
+        class="crn fn1"
+        style="top: 519.24pt; left: 408.95pt; width: 58.43pt"
+      >
+        2,000
+      </div>
+      <div
+        class="cln fn0 sln"
+        style="top: 534.68pt; left: 384.51pt; width: 24.45pt"
+      ></div>
+      <div
+        class="cln fn0 sln"
+        style="top: 534.68pt; left: 442.94pt; width: 24.45pt"
+      ></div>
+      <div
+        class="crb fn1"
+        style="top: 540.82pt; left: 349.39pt; width: 59.56pt"
+      >
+        2,000
+      </div>
+      <div
+        class="crn fn1"
+        style="top: 540.82pt; left: 408.95pt; width: 58.43pt"
+      >
+        2,000
+      </div>
+      <div
+        class="cln fn0 dln"
+        style="top: 556.27pt; left: 384.51pt; width: 24.45pt"
+      ></div>
+      <div
+        class="cln fn0 dln"
+        style="top: 556.27pt; left: 442.94pt; width: 24.45pt"
+      ></div>
+      <div
+        class="clb fn1"
+        style="top: 572.62pt; left: 67.73pt; width: 287.66pt"
+      >
+        TOTAL EQUITY SHARE CAPITAL
+      </div>
+      <div
+        class="crb fn1"
+        style="top: 572.62pt; left: 349.39pt; width: 59.56pt"
+      >
+        71,000
+      </div>
+      <div
+        class="crn fn1"
+        style="top: 572.62pt; left: 408.95pt; width: 58.43pt"
+      >
+        71,000
+      </div>
+      <div
+        class="cln fn0 dln"
+        style="top: 588.08pt; left: 384.51pt; width: 24.45pt"
+      ></div>
+      <div
+        class="cln fn0 dln"
+        style="top: 588.08pt; left: 442.94pt; width: 24.45pt"
+      ></div>
+      <div class="clb fn1" style="top: 604.44pt; left: 46.61pt; width: 24.12pt">
+        4
+      </div>
+      <div
+        class="clb fn1"
+        style="top: 604.44pt; left: 67.73pt; width: 402.65pt"
+      >
+        PARENT COMPANY
+      </div>
+      <div
+        class="cln"
+        style="
+          top: 625pt;
+          left: 68pt;
+          width: 400pt;
+          text-align: justify;
+          font-family: FoundrySterling-Medium;
+          font-size: 7.2pt;
+        "
+      >
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <ix:nonNumeric
+            contextRef="C"
+            name="core:NameParentEntity"
+            continuedAt="C_ZZ_0"
+            ><span class="fn1"
+              >The company is a subsidiary of Smethwick Maintenance Company
+              Limited, a company incorporated in England.
+            </span></ix:nonNumeric
+          >
+        </p>
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <span class="fn1">&#160;</span>
+        </p>
+        <p style="margin-top: 0px; margin-bottom: 0px; text-align: Left">
+          <ix:continuation id="C_ZZ_0"
+            ><span class="fn1"
+              >The consolidated financial statements of Smethwick Maintenance
+              Company Limited are available from their registered office, 336
+              Spon Lane South, West Bromwich, West Midlands, B70 6AZ.</span
+            ></ix:continuation
+          >
+        </p>
+      </div>
+    </div>
+    <div style="display: none">
+      <ix:header
+        ><ix:hidden
+          ><ix:nonNumeric
+            contextRef="B"
+            name="bus:EndDateForPeriodCoveredByReport"
+            >2025-11-30</ix:nonNumeric
+          ><ix:nonNumeric
+            contextRef="B"
+            name="bus:StartDateForPeriodCoveredByReport"
+            >2024-12-01</ix:nonNumeric
+          ><ix:nonNumeric
+            contextRef="C"
+            name="bus:ReportAnAmendedRevisedVersionPreviouslyFiledReportTruefalse"
+            >false</ix:nonNumeric
+          ><ix:nonNumeric
+            contextRef="C"
+            name="bus:ReportIncludesDetailedProfitLossStatementTruefalse"
+            >false</ix:nonNumeric
+          ><ix:nonNumeric contextRef="C" name="bus:EntityDormantTruefalse"
+            >true</ix:nonNumeric
+          ><ix:nonNumeric
+            contextRef="C_ZG_ZH"
+            name="bus:EntityTradingStatus"
+          ></ix:nonNumeric
+          ><ix:nonNumeric
+            contextRef="B"
+            format="ixt:datelonguk"
+            name="aurep:DateAuditorsReport"
+            >10 August 2026</ix:nonNumeric
+          ><ix:nonNumeric
+            contextRef="C_ZI_ZJ"
+            name="bus:LegalFormEntity"
+          ></ix:nonNumeric
+          ><ix:nonNumeric contextRef="C" name="bus:NameProductionSoftware"
+            >CCH Software</ix:nonNumeric
+          ><ix:nonNumeric contextRef="C" name="bus:VersionProductionSoftware"
+            >CCH Accounts Production 2026.200</ix:nonNumeric
+          ><ix:nonNumeric
+            contextRef="C_ZK_ZL"
+            name="bus:AccountingStandardsApplied"
+          ></ix:nonNumeric
+          ><ix:nonNumeric
+            contextRef="C_ZM_ZN"
+            name="bus:AccountsStatusAuditedOrUnaudited"
+          ></ix:nonNumeric
+          ><ix:nonNumeric
+            contextRef="C"
+            name="bus:DescriptionPrincipalActivities"
+            >No description of principal activity</ix:nonNumeric
+          ><ix:nonNumeric
+            contextRef="C"
+            name="bus:ScopeAccounts"
+          ></ix:nonNumeric
+          ><ix:nonNumeric contextRef="C_YE_ZP" name="bus:NameEntityOfficer"
+            >Mrs S S Hunt</ix:nonNumeric
+          ><ix:nonNumeric contextRef="C_YE_ZQ" name="bus:NameEntityOfficer"
+            >Mr M L Cooper</ix:nonNumeric
+          ><ix:nonNumeric contextRef="C_YE_ZR" name="bus:NameEntityOfficer"
+            >Mr G M Cooper</ix:nonNumeric
+          ><ix:nonNumeric contextRef="C_YE_ZS" name="bus:NameEntityOfficer"
+            >Mrs S S Hunt</ix:nonNumeric
+          ><ix:nonNumeric
+            contextRef="C_ZT_ZU"
+            name="bus:ApplicableLegislation"
+          ></ix:nonNumeric
+          ><ix:nonNumeric
+            contextRef="C_ZV_ZW"
+            name="bus:AccountsType"
+          ></ix:nonNumeric></ix:hidden
+        ><ix:references
+          ><link:schemaRef
+            xlink:type="simple"
+            xlink:href="https://xbrl.frc.org.uk/FRS-102/2026-01-01/FRS-102-2026-01-01.xsd"
+          ></link:schemaRef></ix:references
+        ><ix:resources
+          ><xbrli:context id="C"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >00038410</xbrli:identifier
+              ></xbrli:entity
+            ><xbrli:period
+              ><xbrli:startDate>2024-12-01</xbrli:startDate
+              ><xbrli:endDate>2025-11-30</xbrli:endDate></xbrli:period
+            ></xbrli:context
+          ><xbrli:context id="B"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >00038410</xbrli:identifier
+              ></xbrli:entity
+            ><xbrli:period
+              ><xbrli:instant>2025-11-30</xbrli:instant></xbrli:period
+            ></xbrli:context
+          ><xbrli:context id="B_XV_XW"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >00038410</xbrli:identifier
+              ><xbrli:segment
+                ><xbrldi:explicitMember dimension="core:EquityClassesDimension"
+                  >core:ShareCapital</xbrldi:explicitMember
+                ></xbrli:segment
+              ></xbrli:entity
+            ><xbrli:period
+              ><xbrli:instant>2025-11-30</xbrli:instant></xbrli:period
+            ></xbrli:context
+          ><xbrli:context id="E_XV_XW"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >00038410</xbrli:identifier
+              ><xbrli:segment
+                ><xbrldi:explicitMember dimension="core:EquityClassesDimension"
+                  >core:ShareCapital</xbrldi:explicitMember
+                ></xbrli:segment
+              ></xbrli:entity
+            ><xbrli:period
+              ><xbrli:instant>2024-11-30</xbrli:instant></xbrli:period
+            ></xbrli:context
+          ><xbrli:context id="B_XV_YD"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >00038410</xbrli:identifier
+              ><xbrli:segment
+                ><xbrldi:explicitMember dimension="core:EquityClassesDimension"
+                  >core:RetainedEarningsAccumulatedLosses</xbrldi:explicitMember
+                ></xbrli:segment
+              ></xbrli:entity
+            ><xbrli:period
+              ><xbrli:instant>2025-11-30</xbrli:instant></xbrli:period
+            ></xbrli:context
+          ><xbrli:context id="E_XV_YD"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >00038410</xbrli:identifier
+              ><xbrli:segment
+                ><xbrldi:explicitMember dimension="core:EquityClassesDimension"
+                  >core:RetainedEarningsAccumulatedLosses</xbrldi:explicitMember
+                ></xbrli:segment
+              ></xbrli:entity
+            ><xbrli:period
+              ><xbrli:instant>2024-11-30</xbrli:instant></xbrli:period
+            ></xbrli:context
+          ><xbrli:context id="E"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >00038410</xbrli:identifier
+              ></xbrli:entity
+            ><xbrli:period
+              ><xbrli:instant>2024-11-30</xbrli:instant></xbrli:period
+            ></xbrli:context
+          ><xbrli:context id="B_XV_ZD"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >00038410</xbrli:identifier
+              ><xbrli:segment
+                ><xbrldi:explicitMember dimension="core:EquityClassesDimension"
+                  >core:ShareCapitalOrdinaryShareClass1</xbrldi:explicitMember
+                ></xbrli:segment
+              ></xbrli:entity
+            ><xbrli:period
+              ><xbrli:instant>2025-11-30</xbrli:instant></xbrli:period
+            ></xbrli:context
+          ><xbrli:context id="E_XV_ZD"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >00038410</xbrli:identifier
+              ><xbrli:segment
+                ><xbrldi:explicitMember dimension="core:EquityClassesDimension"
+                  >core:ShareCapitalOrdinaryShareClass1</xbrldi:explicitMember
+                ></xbrli:segment
+              ></xbrli:entity
+            ><xbrli:period
+              ><xbrli:instant>2024-11-30</xbrli:instant></xbrli:period
+            ></xbrli:context
+          ><xbrli:context id="B_XV_ZE"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >00038410</xbrli:identifier
+              ><xbrli:segment
+                ><xbrldi:explicitMember dimension="core:EquityClassesDimension"
+                  >core:ShareCapitalOrdinaryShares</xbrldi:explicitMember
+                ></xbrli:segment
+              ></xbrli:entity
+            ><xbrli:period
+              ><xbrli:instant>2025-11-30</xbrli:instant></xbrli:period
+            ></xbrli:context
+          ><xbrli:context id="E_XV_ZE"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >00038410</xbrli:identifier
+              ><xbrli:segment
+                ><xbrldi:explicitMember dimension="core:EquityClassesDimension"
+                  >core:ShareCapitalOrdinaryShares</xbrldi:explicitMember
+                ></xbrli:segment
+              ></xbrli:entity
+            ><xbrli:period
+              ><xbrli:instant>2024-11-30</xbrli:instant></xbrli:period
+            ></xbrli:context
+          ><xbrli:context id="C_YE_YF"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >00038410</xbrli:identifier
+              ><xbrli:segment
+                ><xbrldi:explicitMember dimension="bus:EntityOfficersDimension"
+                  >bus:CompanySecretaryDirector1</xbrldi:explicitMember
+                ></xbrli:segment
+              ></xbrli:entity
+            ><xbrli:period
+              ><xbrli:startDate>2024-12-01</xbrli:startDate
+              ><xbrli:endDate>2025-11-30</xbrli:endDate></xbrli:period
+            ></xbrli:context
+          ><xbrli:context id="F"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >00038410</xbrli:identifier
+              ></xbrli:entity
+            ><xbrli:period
+              ><xbrli:startDate>2023-12-01</xbrli:startDate
+              ><xbrli:endDate>2024-11-30</xbrli:endDate></xbrli:period
+            ></xbrli:context
+          ><xbrli:context id="C_ZG_ZH"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >00038410</xbrli:identifier
+              ><xbrli:segment
+                ><xbrldi:explicitMember
+                  dimension="bus:EntityTradingStatusDimension"
+                  >bus:EntityNoLongerTradingButTradedInPast</xbrldi:explicitMember
+                ></xbrli:segment
+              ></xbrli:entity
+            ><xbrli:period
+              ><xbrli:startDate>2024-12-01</xbrli:startDate
+              ><xbrli:endDate>2025-11-30</xbrli:endDate></xbrli:period
+            ></xbrli:context
+          ><xbrli:context id="C_ZI_ZJ"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >00038410</xbrli:identifier
+              ><xbrli:segment
+                ><xbrldi:explicitMember dimension="bus:LegalFormEntityDimension"
+                  >bus:PrivateLimitedCompanyLtd</xbrldi:explicitMember
+                ></xbrli:segment
+              ></xbrli:entity
+            ><xbrli:period
+              ><xbrli:startDate>2024-12-01</xbrli:startDate
+              ><xbrli:endDate>2025-11-30</xbrli:endDate></xbrli:period
+            ></xbrli:context
+          ><xbrli:context id="C_ZK_ZL"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >00038410</xbrli:identifier
+              ><xbrli:segment
+                ><xbrldi:explicitMember
+                  dimension="bus:AccountingStandardsDimension"
+                  >bus:FRS102</xbrldi:explicitMember
+                ></xbrli:segment
+              ></xbrli:entity
+            ><xbrli:period
+              ><xbrli:startDate>2024-12-01</xbrli:startDate
+              ><xbrli:endDate>2025-11-30</xbrli:endDate></xbrli:period
+            ></xbrli:context
+          ><xbrli:context id="C_ZM_ZN"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >00038410</xbrli:identifier
+              ><xbrli:segment
+                ><xbrldi:explicitMember dimension="bus:AccountsStatusDimension"
+                  >bus:AuditExemptWithAccountantsReport</xbrldi:explicitMember
+                ></xbrli:segment
+              ></xbrli:entity
+            ><xbrli:period
+              ><xbrli:startDate>2024-12-01</xbrli:startDate
+              ><xbrli:endDate>2025-11-30</xbrli:endDate></xbrli:period
+            ></xbrli:context
+          ><xbrli:context id="C_YE_ZP"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >00038410</xbrli:identifier
+              ><xbrli:segment
+                ><xbrldi:explicitMember dimension="bus:EntityOfficersDimension"
+                  >bus:Director1</xbrldi:explicitMember
+                ></xbrli:segment
+              ></xbrli:entity
+            ><xbrli:period
+              ><xbrli:startDate>2024-12-01</xbrli:startDate
+              ><xbrli:endDate>2025-11-30</xbrli:endDate></xbrli:period
+            ></xbrli:context
+          ><xbrli:context id="C_YE_ZQ"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >00038410</xbrli:identifier
+              ><xbrli:segment
+                ><xbrldi:explicitMember dimension="bus:EntityOfficersDimension"
+                  >bus:Director2</xbrldi:explicitMember
+                ></xbrli:segment
+              ></xbrli:entity
+            ><xbrli:period
+              ><xbrli:startDate>2024-12-01</xbrli:startDate
+              ><xbrli:endDate>2025-11-30</xbrli:endDate></xbrli:period
+            ></xbrli:context
+          ><xbrli:context id="C_YE_ZR"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >00038410</xbrli:identifier
+              ><xbrli:segment
+                ><xbrldi:explicitMember dimension="bus:EntityOfficersDimension"
+                  >bus:Director3</xbrldi:explicitMember
+                ></xbrli:segment
+              ></xbrli:entity
+            ><xbrli:period
+              ><xbrli:startDate>2024-12-01</xbrli:startDate
+              ><xbrli:endDate>2025-11-30</xbrli:endDate></xbrli:period
+            ></xbrli:context
+          ><xbrli:context id="C_YE_ZS"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >00038410</xbrli:identifier
+              ><xbrli:segment
+                ><xbrldi:explicitMember dimension="bus:EntityOfficersDimension"
+                  >bus:CompanySecretary1</xbrldi:explicitMember
+                ></xbrli:segment
+              ></xbrli:entity
+            ><xbrli:period
+              ><xbrli:startDate>2024-12-01</xbrli:startDate
+              ><xbrli:endDate>2025-11-30</xbrli:endDate></xbrli:period
+            ></xbrli:context
+          ><xbrli:context id="C_ZT_ZU"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >00038410</xbrli:identifier
+              ><xbrli:segment
+                ><xbrldi:explicitMember
+                  dimension="bus:ApplicableLegislationDimension"
+                  >bus:SmallCompaniesRegimeForAccounts</xbrldi:explicitMember
+                ></xbrli:segment
+              ></xbrli:entity
+            ><xbrli:period
+              ><xbrli:startDate>2024-12-01</xbrli:startDate
+              ><xbrli:endDate>2025-11-30</xbrli:endDate></xbrli:period
+            ></xbrli:context
+          ><xbrli:context id="C_ZV_ZW"
+            ><xbrli:entity
+              ><xbrli:identifier scheme="http://www.companieshouse.gov.uk/"
+                >00038410</xbrli:identifier
+              ><xbrli:segment
+                ><xbrldi:explicitMember dimension="bus:AccountsTypeDimension"
+                  >bus:FullAccounts</xbrldi:explicitMember
+                ></xbrli:segment
+              ></xbrli:entity
+            ><xbrli:period
+              ><xbrli:startDate>2024-12-01</xbrli:startDate
+              ><xbrli:endDate>2025-11-30</xbrli:endDate></xbrli:period
+            ></xbrli:context
+          ><xbrli:unit id="Pure"
+            ><xbrli:measure>xbrli:pure</xbrli:measure></xbrli:unit
+          ><xbrli:unit id="Shares"
+            ><xbrli:measure>xbrli:shares</xbrli:measure></xbrli:unit
+          ><xbrli:unit id="GBP"
+            ><xbrli:measure>iso4217:GBP</xbrli:measure></xbrli:unit
+          ></ix:resources
+        ></ix:header
+      >
+    </div>
+  </body>
+</html>

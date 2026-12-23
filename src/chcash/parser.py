@@ -27,7 +27,7 @@ from datetime import date
 from lxml import etree
 
 from .tags import (BALANCE_SHEET_FIELDS, FIELD_TAGS, FIGURE_FIELDS,
-                   FILING_DIMENSIONS, TEXT_TAGS, dims_match)
+                  FILING_DIMENSIONS, FIXED_ASSET_PARTS, TEXT_TAGS, dims_match)
 
 # Companies House file names look like Prod224_2608_00009918_20260215.html:
 # run number, sequence, company number (8 characters), accounts made-up date.
@@ -302,12 +302,20 @@ def _field_value(numbers, field, end):
     return None
 
 
+def _fixed_assets_from_parts(numbers, end):
+    """Add up the fixed asset lines, for filings that don't tag a fixed assets total."""
+    parts = [value for tag in FIXED_ASSET_PARTS
+             for dims, value in numbers.get(tag, {}).get(end, []) if not dims]
+    return sum(parts) if parts else None
+
 def _build_figures(numbers, made_up_date):
     """One row per balance sheet date: the current year, then the prior year."""
     candidate_dates = {end for tag_dates in numbers.values() for end in tag_dates}
     rows = {}
     for end in candidate_dates:
         row = {field: _field_value(numbers, field, end) for field in FIGURE_FIELDS}
+        if row["fixed_assets"] is None:
+            row["fixed_assets"] = _fixed_assets_from_parts(numbers, end)
         n_balance_sheet = sum(row[field] is not None for field in BALANCE_SHEET_FIELDS)
         if n_balance_sheet:
             rows[end] = (n_balance_sheet, row)

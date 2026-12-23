@@ -80,6 +80,8 @@ BALANCE_SHEET_FIELDS = [
     "provisions", "net_assets", "equity",
 ]
 FIGURE_FIELDS = list(FIELD_TAGS)
+FIXED_ASSET_PARTS = ["PropertyPlantEquipment", "IntangibleAssets",
+                     "InvestmentsFixedAssets", "InvestmentProperty"]
 
 # Text facts kept about each filing: tag local name -> column name
 TEXT_TAGS = {
